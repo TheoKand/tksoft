@@ -238,3 +238,14 @@ address { font-style: normal; }
 .site-footer p { margin: 0; }
 .site-footer a { color: #fff; }
 .site-footer :focus-visible { outline-color: #fbbf24; }
+
+/* AI delivery */
+.section-ai { background: var(--bg-alt); border-top: 4px solid var(--navy); }
+.eyebrow-dark { color: var(--navy); }
+.ai-highlight { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 1rem 1.4rem; margin-bottom: 1.5rem; }
+.ai-highlight p { margin: 0; }
+.grid-3 { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.ai-tag { background: #e8eef5; border-left: 4px solid var(--navy); padding: 0.5rem 0.8rem; border-radius: 4px; }
+.procurement-extra { margin-top: 2rem; }
+.note { color: var(--muted); font-size: 0.95rem; margin-top: 0.75rem; }
+
