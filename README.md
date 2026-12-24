@@ -1,9 +1,9 @@
-# TKSOFT LTD — company website
+# TKSOFT LTD - company website
 
 Single-page static website for TKSOFT LTD (UK software engineering and digital delivery consultancy).
 
-- `index.html` — page content (semantic HTML5, accessible landmarks and headings)
-- `styles.css` — styles (responsive, no frameworks)
+- `index.html` - page content (semantic HTML5, accessible landmarks and headings)
+- `styles.css` - styles (responsive, no frameworks)
 - No build step required.
 
 ## Local preview
