@@ -249,3 +249,14 @@ address { font-style: normal; }
 .procurement-extra { margin-top: 2rem; }
 .note { color: var(--muted); font-size: 0.95rem; margin-top: 0.75rem; }
 
+/* Core capabilities: 6 cards, 3 x 2 on desktop, 2 x 3 on tablet, 1 column on mobile */
+.grid-3col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card-ai { border-top-color: var(--navy); background: var(--bg-alt); }
+
+@media (max-width: 960px) {
+  .grid-3col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .grid-3col { grid-template-columns: 1fr; }
+}
